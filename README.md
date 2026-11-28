@@ -11,7 +11,7 @@ React Native 0.90.0-nightly-20261127-7a2d1d257, from the [React Native reproduce
 
 By hand, on an Android device:
 
-1. Build and install the release APK: `cd ReproducerApp/android && ./gradlew assembleRelease && adb install -r app/build/outputs/apk/release/app-release.apk`.
+1. Build and install the release APK: `cd ReproducerApp && yarn install && cd android && ./gradlew assembleRelease && adb install -r app/build/outputs/apk/release/app-release.apk`.
 2. Open the app. The second View shows the blue ring; the first shows only its pink child, the ring hidden under it.
 
 Scripted: `./reproduce.sh`, with one Android device attached, builds and installs the app, takes a screenshot, and reads the colour 12 points inside each View's left edge, where the ring is, and at its centre. It exits 1 while the ring shows on the empty View and the child's pink shows where the ring is on the other, 0 once the ring draws over the child, and 2 when a step fails. The screenshot lands in `screenshot.png`.
