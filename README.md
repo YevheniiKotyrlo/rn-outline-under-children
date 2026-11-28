@@ -2,7 +2,7 @@
 
 ![Build](https://github.com/YevheniiKotyrlo/rn-outline-under-children/workflows/Pre%20Merge%20Checks/badge.svg)
 
-React Native 0.90.0-nightly-20261127-7a2d1d257, from the [React Native reproducer template](https://github.com/react-native-community/reproducer-react-native). `App.tsx` renders two light blue 100x100 Views, each with `outlineWidth: 8`, `outlineColor: '#0000ff'` and `outlineOffset: -16`, so a blue ring 8 to 16 points inside the box:
+React Native 0.90.0-nightly-20261128-32260ddbe, from the [React Native reproducer template](https://github.com/react-native-community/reproducer-react-native). `App.tsx` renders two light blue 100x100 Views, each with `outlineWidth: 8`, `outlineColor: '#0000ff'` and `outlineOffset: -16`, so a blue ring 8 to 16 points inside the box:
 
 1. holding a pink child View that fills it;
 2. holding nothing.
